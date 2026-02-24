@@ -1,1 +1,1 @@
-pip install PIL
+!pip install PIL
